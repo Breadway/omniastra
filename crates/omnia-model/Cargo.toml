@@ -1,6 +1,7 @@
 [package]
 name = "omnia-model"
 version.workspace = true
+license.workspace = true
 edition.workspace = true
 
 [features]
