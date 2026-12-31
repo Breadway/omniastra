@@ -20,3 +20,9 @@ cargo run --release -p omnia-cli -- play games/skirmish.ron --p1 mcts:64 --p2 ra
 cargo run --release -p omnia-cli -- benchmark --model nano
 cargo run --release -p omnia-cli -- transfer experiments/smoke.json
 ```
+
+## License
+
+The project is licensed under the MIT License; see [LICENSE](LICENSE).
+
+Third-party components and their licences are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
